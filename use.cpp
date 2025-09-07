@@ -2,5 +2,5 @@
 using namespace std;
 
 int main() {
-    cout<<"这是第一个版本";
+    cout<<"这是第二个版本";
 }
